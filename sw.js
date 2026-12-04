@@ -1,5 +1,5 @@
 // ให้แอปเปิดได้แม้ไม่มีอินเทอร์เน็ต (เก็บเฉพาะตัวแอป ข้อมูลที่กรอกอยู่ใน IndexedDB ของเครื่อง)
-var CACHE = "drone-survey-20261204-144050";
+var CACHE = "drone-survey-20261204-144657";
 var FILES = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png"];
 
 self.addEventListener("install", function (e) {
